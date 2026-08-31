@@ -1,0 +1,24 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    border: solid 1px pink;
+}
+body{
+    background: linear-gradient(#F0CEBB,#F0CEBB);
+    background-size: cover;
+    text-align: center;
+    color: black;
+    text-decoration:dotted;
+}
+
+h2 {
+    background-color: pink;
+}
+
+.Hello{
+    animation: wobble 0.5s ease-in-out infinite alternate;
+}
+@keyframes wobble {
+    0%{rotate: -5deg;}
+    100%{rotate: 5deg}
+}
